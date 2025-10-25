@@ -240,7 +240,7 @@ Role documentation: [lean_delivery.jenkins](https://galaxy.ansible.com/lean_deli
 
     * Review the list of installed and enabled plugins.
 
-    * Reflection: Which plugins seem useful or          unnecessary based on your experience?
+    * Reflection: Which plugins seem useful or unnecessary based on your experience?
       
       Example: Blue Ocean might be specialized; Code Pipeline could be worth exploring.
 
